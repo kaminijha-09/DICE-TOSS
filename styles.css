@@ -1,0 +1,39 @@
+.container{
+  height: 70vh;
+  text-align: center;
+  margin: auto;
+}
+.dice{
+  text-align: center;
+  display: inline-block;
+
+}
+
+body{
+  background-color: #733635;
+}
+
+h1{
+  margin: 30px;
+  color: aqua;
+  text-align: center;
+  font-family: "lobster", cursive;
+  font-size: 8rem;
+  text-shadow: 5px  0 black ;
+}
+
+p{
+  font-size: 2rem;
+ 
+  color: #4ECCA3;
+  font-family: "indie flower", cursive;
+}
+img{
+  width: 80% ;
+}
+footer{
+  margin-top: 5%;
+  text-align: center;
+  color: antiquewhite;
+  font-family: "indie flower", cursive;
+}
